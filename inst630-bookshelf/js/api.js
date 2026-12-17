@@ -1,3 +1,5 @@
+// AI assistance: Claude (Anthropic), December 2026, assisted with the Open Library search implementation. See README.md.
+
 const SEARCH_URL = "https://openlibrary.org/search.json";
 const COVER_URL = "https://covers.openlibrary.org/b/id";
 const TIMEOUT_MS = 12000;

@@ -1,3 +1,5 @@
+// AI assistance: Claude (Anthropic), December 2026, assisted with the Friends page controller. See README.md.
+
 // Friends controller: connects the Friends pages to the friends model and view.
 
 import * as friends from "./friends.js";

@@ -1,3 +1,5 @@
+// AI assistance: Claude (Anthropic), December 2026, assisted with the visual bookshelf and book-details rendering. See README.md.
+
 import { STATUSES } from "./model.js";
 
 const DECORATIONS = { reading: "mug", want: "plant", finished: "vase" };

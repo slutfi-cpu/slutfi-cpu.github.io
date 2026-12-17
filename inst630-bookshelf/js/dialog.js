@@ -1,3 +1,5 @@
+// AI assistance: Claude (Anthropic), December 2026, assisted with the Add/Edit dialog and book lookup interface. See README.md.
+
 // The Add and Edit dialog, including the Open Library search and cover upload.
 
 import { searchBooks } from "./api.js";

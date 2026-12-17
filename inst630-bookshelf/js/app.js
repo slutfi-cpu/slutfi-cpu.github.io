@@ -1,3 +1,5 @@
+// AI assistance: Claude (Anthropic), December 2026, assisted with the bookshelf controller and interaction logic. See README.md.
+
 import * as model from "./model.js";
 import { openBookDialog, setUpDialog } from "./dialog.js";
 import { loadFriends, getFriendsWith } from "./friends.js";

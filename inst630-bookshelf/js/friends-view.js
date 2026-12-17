@@ -1,3 +1,5 @@
+// AI assistance: Claude (Anthropic), December 2026, assisted with the Friends feed and profile rendering. See README.md.
+
 // Friends view: the ratings feed, the list of people, and a friend's shelf.
 
 import {

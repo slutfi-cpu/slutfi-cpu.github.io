@@ -1,3 +1,5 @@
+// AI assistance: Claude (Anthropic), December 2026, assisted with the sample-reader data and local social activity. See README.md.
+
 // Friends model: sample readers, their ratings, and what you follow, like and
 // comment on. Your own activity is saved in the browser.
 

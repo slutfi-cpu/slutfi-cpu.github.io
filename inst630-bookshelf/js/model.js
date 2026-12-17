@@ -1,3 +1,5 @@
+// AI assistance: Claude (Anthropic), December 2026, assisted with the book data model and browser persistence. See README.md.
+
 const BOOKS_KEY = "shelf-notes-my-books";
 const SETTINGS_KEY = "shelf-notes-settings";
 const EARLIER_KEYS = [

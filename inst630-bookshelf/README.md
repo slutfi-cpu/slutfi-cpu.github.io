@@ -54,4 +54,6 @@ The code follows model-view-controller.
 
 ## AI acknowledgment
 
-Claude (Anthropic) assisted in writing some of the HTML, CSS, and JavaScript in this version, and also designed the logo, I directed the work: I chose the project idea, features, design direction, and books, and supplied the original Figma mockup and checkpoint app. 
+Claude (Anthropic) assisted in writing some of the HTML, CSS, and JavaScript in this version, and also designed the logo, I directed the work: I chose the project idea, features, design direction, and books, and supplied the original Figma mockup and checkpoint app.
+
+ChatGPT (OpenAI) assisted in restoring and organizing the source-code AI annotations. No application logic was changed in that annotation pass.
