@@ -1,7 +1,4 @@
-// AI assistance: Claude (Anthropic). See README.md for details.
 
-// Book search, using the free Open Library API.
-// Docs: https://openlibrary.org/dev/docs/api/search
 
 const SEARCH_URL = "https://openlibrary.org/search.json";
 const COVER_URL = "https://covers.openlibrary.org/b/id";
