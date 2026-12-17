@@ -1,5 +1,4 @@
-// AI annotation: written by Claude (Anthropic) in December 2026 at Saja Lutfi's
-// direction, from her proposal, Figma mockup and design references. See README.md.
+// AI assistance: Claude (Anthropic). See README.md for details.
 
 // Model: the books and display settings, and saving them in the browser.
 // Nothing in this file touches the page.
