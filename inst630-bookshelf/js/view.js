@@ -1,6 +1,3 @@
-// View: builds the page from the data it is given.
-// It never changes the data. It only calls the handlers that app.js passes in.
-
 import { STATUSES } from "./model.js";
 
 const DECORATIONS = { reading: "mug", want: "plant", finished: "vase" };
