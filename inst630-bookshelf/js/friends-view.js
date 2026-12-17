@@ -1,5 +1,3 @@
-// AI assistance: Claude (Anthropic). See README.md for details.
-
 // Friends view: the ratings feed, the list of people, and a friend's shelf.
 
 import {

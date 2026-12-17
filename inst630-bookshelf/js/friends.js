@@ -1,5 +1,3 @@
-// AI assistance: Claude (Anthropic). See README.md for details.
-
 // Friends model: sample readers, their ratings, and what you follow, like and
 // comment on. Your own activity is saved in the browser.
 

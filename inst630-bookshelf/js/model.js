@@ -1,5 +1,3 @@
-// AI assistance: Claude (Anthropic). See README.md for details.
-
 // Model: the books and display settings, and saving them in the browser.
 // Nothing in this file touches the page.
 

@@ -1,5 +1,3 @@
-// AI assistance: Claude (Anthropic). See README.md for details.
-
 // View: builds the page from the data it is given.
 // It never changes the data. It only calls the handlers that app.js passes in.
 

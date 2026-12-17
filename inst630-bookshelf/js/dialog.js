@@ -1,5 +1,3 @@
-// AI assistance: Claude (Anthropic). See README.md for details.
-
 // The Add and Edit dialog, including the Open Library search and cover upload.
 
 import { searchBooks } from "./api.js";
