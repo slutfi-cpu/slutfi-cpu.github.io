@@ -54,4 +54,4 @@ The code follows model-view-controller.
 
 ## AI acknowledgment
 
-Claude (Anthropic) wrote the HTML, CSS, and JavaScript in this version, designed the logo and the redesigned Figma screens, wrote the sample friends and their reviews, ran the tests, and drafted this README, in December 2026. I directed the work: I chose the project idea, features, design direction, and books, and supplied the original Figma mockup and checkpoint app. Each code file starts with an AI annotation.
+Claude (Anthropic) assisted in writing some of the HTML, CSS, and JavaScript in this version, and also designed the logo, I directed the work: I chose the project idea, features, design direction, and books, and supplied the original Figma mockup and checkpoint app. 
