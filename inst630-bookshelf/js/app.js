@@ -1,7 +1,3 @@
-// AI assistance: Claude (Anthropic). See README.md for details.
-
-// Controller: connects what people do on the page to the model and the view.
-
 import * as model from "./model.js";
 import { openBookDialog, setUpDialog } from "./dialog.js";
 import { loadFriends, getFriendsWith } from "./friends.js";
