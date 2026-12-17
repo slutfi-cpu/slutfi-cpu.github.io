@@ -1,6 +1,3 @@
-// Model: the books and display settings, and saving them in the browser.
-// Nothing in this file touches the page.
-
 const BOOKS_KEY = "shelf-notes-my-books";
 const SETTINGS_KEY = "shelf-notes-settings";
 const EARLIER_KEYS = [
