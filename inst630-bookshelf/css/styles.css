@@ -361,7 +361,7 @@ legend {
   min-height: 358px;
   padding: 26px 4px 0;
   border-bottom: 12px solid var(--board);
-  overflow-x: auto;
+  overflow: auto hidden;
   scrollbar-width: thin;
   scrollbar-color: var(--line) transparent;
 }
@@ -744,7 +744,7 @@ button.cover:hover {
   gap: 18px;
   padding: 8px 20px 0;
   border-bottom: 12px solid var(--board);
-  overflow-x: auto;
+  overflow: auto hidden;
   scrollbar-width: thin;
   scrollbar-color: var(--line) transparent;
 }
@@ -962,6 +962,9 @@ dialog label {
 dialog label input {
   font-weight: 400;
 }
+.lookup-form input {
+  margin-top: 0.5rem;
+}
 .lookup-status {
   margin-top: 0.75rem;
   color: var(--quiet);
@@ -1010,7 +1013,7 @@ dialog label input {
   gap: 0.9rem;
 }
 .field > :is(input, select) {
-  margin-top: 0.25rem;
+  margin-top: 0.5rem;
 }
 .cover-field {
   display: flex;
@@ -1114,7 +1117,14 @@ dialog label input {
     margin-inline: 0 6px;
   }
   .display .cover-title {
-    font-size: 1rem;
+    font-size: 0.85rem;
+  }
+  .display .cover-author {
+    font-size: 0.7rem;
+  }
+  .display .ribbon {
+    right: 16px;
+    width: 16px;
   }
   .friends-layout {
     grid-template-columns: minmax(0, 1fr);
