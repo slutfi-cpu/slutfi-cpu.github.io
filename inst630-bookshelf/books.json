@@ -1,0 +1,96 @@
+[
+  {
+    "id": "verity",
+    "title": "Verity",
+    "author": "Colleen Hoover",
+    "status": "reading",
+    "pages": 352,
+    "cover": "https://covers.openlibrary.org/b/id/8747160-L.jpg",
+    "style": 11
+  },
+  {
+    "id": "courage",
+    "title": "The Courage to Be Disliked",
+    "author": "Ichiro Kishimi",
+    "status": "reading",
+    "pages": 280,
+    "cover": "https://covers.openlibrary.org/b/id/15658474-L.jpg",
+    "style": 5
+  },
+  {
+    "id": "rabbit-moon",
+    "title": "Rabbit Moon",
+    "author": "Jennifer Haigh",
+    "status": "want",
+    "pages": 288,
+    "cover": "images/rabbit-moon.jpg",
+    "style": 2
+  },
+  {
+    "id": "four-agreements",
+    "title": "The Four Agreements",
+    "author": "Don Miguel Ruiz",
+    "status": "want",
+    "pages": 144,
+    "cover": "https://covers.openlibrary.org/b/id/924521-L.jpg",
+    "style": 7
+  },
+  {
+    "id": "berry-pickers",
+    "title": "The Berry Pickers",
+    "author": "Amanda Peters",
+    "status": "finished",
+    "pages": 320,
+    "cover": "https://covers.openlibrary.org/b/id/14532962-L.jpg",
+    "style": 3,
+    "rating": 5,
+    "favorite": true
+  },
+  {
+    "id": "evelyn-hugo",
+    "title": "The Seven Husbands of Evelyn Hugo",
+    "author": "Taylor Jenkins Reid",
+    "status": "finished",
+    "pages": 400,
+    "cover": "https://covers.openlibrary.org/b/id/8354226-L.jpg",
+    "style": 8,
+    "favorite": true
+  },
+  {
+    "id": "then-she-was-gone",
+    "title": "Then She Was Gone",
+    "author": "Lisa Jewell",
+    "status": "finished",
+    "pages": 384,
+    "cover": "https://covers.openlibrary.org/b/id/10139078-L.jpg",
+    "style": 10
+  },
+  {
+    "id": "psychology-of-money",
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "status": "reading",
+    "pages": 272,
+    "cover": "https://covers.openlibrary.org/b/id/15256769-L.jpg",
+    "style": 9
+  },
+  {
+    "id": "unhoneymooners",
+    "title": "The Unhoneymooners",
+    "author": "Christina Lauren",
+    "status": "want",
+    "pages": 400,
+    "cover": "https://covers.openlibrary.org/b/id/8798616-L.jpg",
+    "style": 4
+  },
+  {
+    "id": "wedding-people",
+    "title": "The Wedding People",
+    "author": "Alison Espach",
+    "status": "finished",
+    "pages": 384,
+    "cover": "https://covers.openlibrary.org/b/id/14647406-L.jpg",
+    "style": 0,
+    "favorite": true
+  }
+]

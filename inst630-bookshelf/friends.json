@@ -1,0 +1,173 @@
+{
+  "books": [
+    {
+      "id": "circe",
+      "title": "Circe",
+      "author": "Madeline Miller",
+      "pages": 404,
+      "cover": "https://covers.openlibrary.org/b/id/8739376-L.jpg",
+      "style": 6
+    },
+    {
+      "id": "pachinko",
+      "title": "Pachinko",
+      "author": "Min Jin Lee",
+      "pages": 560,
+      "cover": "https://covers.openlibrary.org/b/id/8044605-L.jpg",
+      "style": 1
+    }
+  ],
+  "people": [
+    {
+      "id": "amina",
+      "name": "Amina Ali",
+      "handle": "@aminareads",
+      "initials": "AA",
+      "color": "#f2a3cd",
+      "ink": "#2b0c1f",
+      "following": true,
+      "favorites": ["berry-pickers", "verity", "then-she-was-gone"],
+      "reading": ["courage", "rabbit-moon"],
+      "finished": [
+        "berry-pickers",
+        "verity",
+        "then-she-was-gone",
+        "four-agreements"
+      ]
+    },
+    {
+      "id": "noor",
+      "name": "Noor James",
+      "handle": "@noorreads",
+      "initials": "NJ",
+      "color": "#b9d6f2",
+      "ink": "#123f9e",
+      "following": true,
+      "favorites": ["verity"],
+      "reading": ["psychology-of-money"],
+      "finished": ["verity", "wedding-people"]
+    },
+    {
+      "id": "leah",
+      "name": "Leah Brooks",
+      "handle": "@leahsbooks",
+      "initials": "LB",
+      "color": "#e9ad35",
+      "ink": "#221703",
+      "following": true,
+      "favorites": ["circe"],
+      "reading": ["berry-pickers"],
+      "finished": ["four-agreements", "circe", "unhoneymooners"]
+    },
+    {
+      "id": "maya",
+      "name": "Maya Torres",
+      "handle": "@mayareads",
+      "initials": "MT",
+      "color": "#1c7139",
+      "ink": "#ffffff",
+      "following": false,
+      "favorites": ["pachinko"],
+      "reading": ["circe"],
+      "finished": ["pachinko", "evelyn-hugo"]
+    },
+    {
+      "id": "eli",
+      "name": "Eli Park",
+      "handle": "@eliparkbooks",
+      "initials": "EP",
+      "color": "#ee7430",
+      "ink": "#220e03",
+      "following": false,
+      "favorites": ["psychology-of-money"],
+      "reading": ["courage"],
+      "finished": ["psychology-of-money"]
+    },
+    {
+      "id": "priya",
+      "name": "Priya Shah",
+      "handle": "@priyasshelf",
+      "initials": "PS",
+      "color": "#56307a",
+      "ink": "#f8dfc0",
+      "following": false,
+      "favorites": ["evelyn-hugo"],
+      "reading": ["wedding-people"],
+      "finished": ["evelyn-hugo", "then-she-was-gone"]
+    }
+  ],
+  "posts": [
+    {
+      "id": "post-1",
+      "person": "amina",
+      "book": "berry-pickers",
+      "rating": 5,
+      "review": "The two storylines meet so gently. I finished it on the bus and missed my stop.",
+      "likes": 13,
+      "comments": [
+        {
+          "person": "noor",
+          "text": "Adding this one now. Did you cry?"
+        },
+        {
+          "person": "amina",
+          "text": "Twice. Bring tissues."
+        },
+        {
+          "person": "leah",
+          "text": "I’m halfway through and already worried about everyone."
+        }
+      ]
+    },
+    {
+      "id": "post-2",
+      "person": "noor",
+      "book": "verity",
+      "rating": 5,
+      "review": "Read it in one sitting. I need someone to talk to about that ending.",
+      "likes": 8,
+      "comments": [
+        {
+          "person": "amina",
+          "text": "Call me when you’ve recovered."
+        }
+      ]
+    },
+    {
+      "id": "post-3",
+      "person": "maya",
+      "book": "pachinko",
+      "rating": 5,
+      "review": "Long, and I still wanted another hundred pages.",
+      "likes": 21,
+      "comments": []
+    },
+    {
+      "id": "post-4",
+      "person": "leah",
+      "book": "circe",
+      "rating": 4,
+      "review": "A slow start, then I couldn’t leave the island.",
+      "likes": 5,
+      "comments": []
+    },
+    {
+      "id": "post-5",
+      "person": "amina",
+      "book": "then-she-was-gone",
+      "rating": 4,
+      "review": "I kept saying one more chapter until it was 2 a.m.",
+      "likes": 12,
+      "comments": []
+    },
+    {
+      "id": "post-6",
+      "person": "eli",
+      "book": "psychology-of-money",
+      "rating": 4,
+      "review": "Short chapters, so it was easy to finish on lunch breaks.",
+      "likes": 3,
+      "comments": []
+    }
+  ]
+}
